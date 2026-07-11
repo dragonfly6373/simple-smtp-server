@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMTP Inbox Client</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="app-header">
+        <h1>SMTP Inbox</h1>
+        <div class="header-actions">
+            <button id="refresh-btn" type="button">Refresh</button>
+        </div>
+    </header>
+
+    <main class="layout">
+        <section class="inbox-panel">
+            <div class="panel-header">
+                <h2>Inbox List</h2>
+                <div class="sender-filter-label" for="sender-filter-select">
+                    <select id="sender-filter-select">
+                        <option value="">All senders</option>
+                    </select>
+                </div>
+            </div>
+            <div class="inbox-toolbar">
+                <label class="keyword-filter-label" for="keyword-filter-input">
+                    <input id="keyword-filter-input" type="text" placeholder="input keyword">
+                </label>
+                <button id="keyword-apply-btn" type="button">Search</button>
+            </div>
+            <div class="bulk-actions" aria-label="Bulk actions">
+                <button id="mark-read-btn" type="button" disabled>Mark read</button>
+                <button id="mark-unread-btn" type="button" disabled>Mark unread</button>
+                <button id="archive-btn" type="button" disabled>Archive</button>
+                <button id="delete-btn" type="button" disabled>Delete</button>
+            </div>
+            <div class="inbox-header">
+                <label class="select-all-label" for="select-all-checkbox">
+                    <input id="select-all-checkbox" type="checkbox">
+                    <span>Select all</span>
+                </label>
+                <span id="selected-count" class="selected-count">0 selected</span>
+            </div>
+            <ul id="email-list" class="email-list" aria-label="Email list"></ul>
+            <div class="pagination-controls" aria-label="Inbox pagination">
+                <p id="inbox-status" class="status-text">Loading emails...</p>
+                <button id="prev-page-btn" type="button">Prev</button>
+                <span id="page-indicator" class="page-indicator">Page 1</span>
+                <button id="next-page-btn" type="button">Next</button>
+            </div>
+        </section>
+
+        <section class="detail-panel">
+            <h2>Email Detail</h2>
+            <div id="email-detail" class="email-detail empty-state">
+                Select an email from the inbox to view full content.
+            </div>
+        </section>
+    </main>
+
+    <script src="index.js"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+{
+  "name": "smtp-server",
+  "version": "1.0.0",
+  "description": "",
+  "main": "src/app.js",
+  "scripts": {
+    "test": "node test.js",
+    "start": "node src/app.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "letterparser": "^0.1.8",
+    "mailparser": "^3.9.14",
+    "sqlite3": "^5.1.7",
+    "smtp-server": "^3.19.2"
+  }
+}
